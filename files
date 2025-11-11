@@ -1,0 +1,9 @@
+npx shadcn-ui@latest init
+npx shadcn-ui@latest add button textarea scroll-area
+
+    src/App.js - Main app (17 lines shown above)
+    src/mockData.js - Mock data (60 lines shown above)
+    src/components/ChatInterface.jsx - Main UI (175 lines shown above)
+    src/components/ChatSidebar.jsx - Sidebar (106 lines shown above)
+    src/components/MessageBubble.jsx - Messages (43 lines shown above)
+    src/components/SuggestedPrompts.jsx - Prompts (28 lines shown above)
